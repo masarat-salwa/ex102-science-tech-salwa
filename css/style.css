@@ -112,3 +112,9 @@ body.board{--fs:21px}body.board main{max-width:1500px}body.board .hdr{height:52p
 .score{font-weight:800;color:var(--teal)}
 .mb{margin-bottom:8px}
 .bk-txt .tx p,.card,.chip,.note{overflow-wrap:anywhere}
+
+/* الجوال 2026-12-13: رمز المقرر وشارة السنة كل واحد بسطر بدون تداخل */
+@media (max-width:768px){
+  .hero .in .code{display:table;margin:0 0 8px}
+  .hero .in .pill{display:inline-block;line-height:1.6;margin:0 0 6px}
+}
